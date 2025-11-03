@@ -69,3 +69,48 @@ cat pvs.txt
 cat lvs.txt 
 git init
 git status
+git add .
+git commit -m "TP2 de Milton Flores"
+git config --global user.email miltonflores@gmail.com
+git config --global user.name MiltonFlores2357
+git remote add origin https://github.com/MiltonFlores2357/TP2_Flores_Milton.git
+git push -u origin master
+git branch -M main 
+git remote add origin https://github.com/MiltonFlores2357/TP2_Flores_Milton.git
+git push -u origin main
+echo "# TP2_Flores_Milton" >> README.md 
+git init 
+git add README.md 
+git commit -m "primer commit" 
+git branch -M main 
+git remote add origin https://github.com/MiltonFlores2357/TP2_Flores_Milton.git
+echo "# TP2_Flores_Milton" >> README.md 
+git init 
+git add README.md 
+git commit -m "primer commit" 
+git branch -M main 
+git remote add origin https://github.com/MiltonFlores2357/TP2_Flores_Milton.git
+echo "# TP2_Flores_Milton" >> README.md 
+git init 
+git add README.md 
+git commit -m "primer commit" 
+git branch -M main 
+git remote add origin https://github.com/MiltonFlores2357/TP2_Flores_Milton.git
+git remote add origin https://github.com/tunombreusuario/AySO.git
+git push -u origin master
+git remote add origin https://github.com/MiltonFlores2357/TP2_Flores_Milton.git
+git push -u origin main
+echo "# TP2_Flores_Milton" >> README.md 
+git init 
+git add README.md 
+git commit -m "primer commit" 
+git branch -M main 
+git remote add origin https://github.com/MiltonFlores2357/TP2_Flores_Milton.git
+echo "# TP2_Flores_Milton" >> README.md 
+git init 
+git add README.md 
+git commit -m "primer commit" 
+git branch -M main 
+git remote add origin https://github.com/MiltonFlores2357/TP2_Flores_Milton.git
+ssh-keygen -t ed25519 -C "tu_email@ejemplo.com"
+git init
