@@ -1,0 +1,65 @@
+    1  fdisk -l
+    2  sudo fdisk -l
+    3  sudo fdisk /dev/sdd
+    4  free
+    5  free -h
+    6  sudo mkswap /dev/sdd1
+    7  free
+    8  swapon -a
+    9  sudo swapon /dev/sdd1
+   10  swapon -s
+   11  free
+   12  free -h
+   13  fdisk -l
+   14  sudo fdisk -l
+   15  sudo fdisk /dev/sdc
+   16  sudo wipefs -a/dav/sdd2
+   17  sudo wipefs -a /dev/sdd2
+   18  sudo wipefs -a /dev/sdd3
+   19  sudo wipefs -a /dev/sdd5
+   20  sudo wipefs -a /dev/sdd6
+   21  sudo wipefs -a /dev/sdc1
+   22  sudo wipefs -a /dev/sdc2
+   23  sudo pvcreate /dev/sdd2
+   24  sudo pvcreate /dev/sdd3
+   25  sudo pvcreate /dev/sdd5
+   26  sudo pvcreate /dev/sdd6
+   27  sudo pvcreate /dev/sdc1
+   28  sudo pvcreate /dev/sdc2
+   29  sudo pvs
+   30  sudo vgcreate vg_datos /dev/sdc1 /dev/sdd2
+   31  sudo vgs
+   32  sudo pvs
+   33  sudo vgcreate vg_web /dev/sdc2
+   34  sudo pvs
+   35  sudo lvcreate -L 1G vg_web -n lv_web1
+   36  sudo lvcreate -L 512M vg_web -n lv_web2
+   37  sudo lvcreate -L 512M vg_web -n lv_web3
+   38  sudo LVS
+   39  sudo lvs
+   40  sudo pvs
+   41  sudo fdisk -l
+   42  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web1
+   43  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web2
+   44  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web3
+   45  exit
+   46  df. -h
+   47  df -h
+   48  sudo mount /dev/sdb1 /mnt/sdb1
+   49  lsblk --fs
+   50  sudo fdisk -l /dev/sdb
+   51  sudo fdisk -l /dev/sdb1
+   52  sudo fdisk -l /dev/sdd1
+   53  df -h
+   54  sudo fdisk -l /dev/sdd1
+   55  sudo mount /dev/sdb1 /mnt/sdb1
+   56  sudo mount /dev/sdd /mnt/sdd1
+   57  sudo mount /dev/sdd1 /mnt/sdd1
+   58  exit
+   59  ls -l
+   60  exit
+   61  history
+   62  sudo pvs > pvs.txt
+   63  sudo vgs > vgs.txt
+   64  sudo lvs > lvs.txt
+   65  history > historial_lvm.txt
